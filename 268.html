@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>静夜灯下分享会 - 钢琴主题招新页面</title>
+    <style>
+        /* 固定.page样式，背景色为学号1专属薄荷牛奶绿#E8FFF4 */
+        .page {
+            display: inline-block;
+            background-color: #E8FFF4;
+            box-shadow: 0 0 30px rgba(80, 58, 35, 0.25);
+            text-align: left;
+            max-width: 720px;
+        }
+
+        /* 1. 并集选择器：统一所有标题样式 */
+        h1, h2, h3, h4, h5, h6 {
+            color: #2A6F6F;
+            font-family: "Microsoft YaHei", "宋体", sans-serif;
+            margin: 18px 22px;
+            font-weight: 600;
+        }
+
+        /* 2. ID选择器：强调重要提示（放大+加粗+特殊色） */
+        p#intro {
+            font-size: 19px;
+            font-weight: bold;
+            color: #C73E1D;
+            margin: 12px 22px;
+            line-height: 1.7;
+        }
+
+        /* 3. 链接伪类：控制链接各状态样式 */
+        a:link {
+            color: #2A6F6F;
+            text-decoration: none;
+            border-bottom: 1px dashed #2A6F6F;
+        }
+        a:visited {
+            color: #609660;
+            border-bottom-color: #609660;
+        }
+        a:hover {
+            color: #C73E1D;
+            text-decoration: none;
+            border-bottom: 2px solid #C73E1D;
+            background-color: #F0FBF8;
+        }
+        a:active {
+            color: #FF8C38;
+            border-bottom-color: #FF8C38;
+        }
+
+        /* 4. 带类名的链接：区分red、blue类链接 */
+        a.red {
+            color: #C73E1D;
+            font-weight: bold;
+            border-bottom-color: #C73E1D;
+        }
+        a.blue {
+            color: #2A6F6F;
+            font-weight: bold;
+            border-bottom-color: #2A6F6F;
+        }
+
+        /* 5. 后代选择器：仅div内表格中的链接生效 */
+        div table a {
+            font-style: italic;
+            color: #609660;
+            border-bottom: 1px dashed #609660;
+        }
+
+        /* 6. 伪元素：文本美化 */
+        p::first-letter {
+            font-size: 26px;
+            color: #2A6F6F;
+            font-weight: bold;
+            margin-right: 2px;
+        }
+        div::first-line {
+            line-height: 2;
+            font-weight: 500;
+        }
+
+        /* 辅助样式：优化内容可读性（不违反要求） */
+        p {
+            color: #333333;
+            font-size: 17px;
+            line-height: 1.8;
+            margin: 12px 22px;
+            text-align: justify;
+        }
+        table {
+            border-collapse: collapse;
+            margin: 12px 22px 22px;
+            width: calc(100% - 44px);
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+        th, td {
+            border: 1px solid #88AAAA;
+            padding: 12px;
+            text-align: center;
+            font-size: 16px;
+        }
+        th {
+            background-color: #D0E8E8;
+            color: #2A6F6F;
+            font-weight: 600;
+        }
+        tr:nth-child(even) {
+            background-color: #F8FBFB;
+        }
+        .notice {
+            background-color: #F0FBF8;
+            padding: 18px;
+            margin: 12px 22px 25px;
+            border-left: 5px solid #609660;
+            border-radius: 0 4px 4px 0;
+        }
+        .link-area {
+            margin: 18px 22px;
+            padding: 10px 0;
+            border-top: 1px solid #D0E8E8;
+            border-bottom: 1px solid #D0E8E8;
+        }
+    </style>
+</head>
+<body>
+    <!-- 调用.page样式，包裹所有页面内容 -->
+    <div class="page">
+        <!-- ① 顶部标题区：突出静夜+钢琴主题 -->
+        <div>
+            <h1>静夜灯下分享会 · Night Lamp Sharing - 钢琴艺术专场招新</h1>
+        </div>
+
+        <!-- ② 活动介绍区：含钢琴相关内容+重要提示 -->
+        <div>
+            <h2 id="intro">活动介绍</h2>
+            <p>当夜色漫过校园，艺术楼的灯光却格外温暖——这里是“静夜灯下分享会·钢琴艺术专场”的专属空间。我们以钢琴为纽带，邀请每一位热爱音乐、钟情阅读的同学，在暖灯下共读钢琴名家传记、赏析古典曲谱背后的故事，或是分享练琴时与《致爱丽丝》《月光奏鸣曲》的难忘邂逅。</p>
+            <p>不同于传统的钢琴训练，我们更注重“文字与琴键的对话”：你可以带着一本《肖邦传》来分享大师的创作灵感，也能捧着《钢琴艺术史》聊聊不同时代的演奏风格，甚至可以现场用手机播放一段自己的练琴录音，和大家探讨曲目处理的细节。无论你是钢琴社的老社员，还是刚接触钢琴的“小白”，只要愿意倾听与表达，就能在这里找到共鸣。</p>
+            <p id="intro">重要提示：本次专场与校园钢琴社（2025年招新中）联动，分享会优秀参与者可获得钢琴社“一对一”带教体验机会，现场可咨询钢琴社报名细节，也可通过下方链接跳转至钢琴社招新页面了解更多！</p>
+        </div>
+
+        <!-- ③ 活动报名信息表格区：含“分享主题”列（5行，含钢琴相关主题） -->
+        <div>
+            <h3>本期钢琴主题分享报名成员信息</h3>
+            <table>
+                <tr>
+                    <th>姓名</th>
+                    <th>联系电话</th>
+                    <th>分享主题（钢琴相关）</th>
+                    <th>报名时间</th>
+                </tr>
+                <tr>
+                    <td>陈曦（钢琴社社长）</td>
+                    <td>138****5678</td>
+                    <td>《钢琴社2025招新手册》核心内容解读</td>
+                    <td>2025-03-10</td>
+                </tr>
+                <tr>
+                    <td>林墨（钢琴社指导部）</td>
+                    <td>139****8765</td>
+                    <td>《致爱丽丝》曲谱背后的爱情故事</td>
+                    <td>2025-03-11</td>
+                </tr>
+                <tr>
+                    <td>苏晴（钢琴社老社员）</td>
+                    <td>137****4321</td>
+                    <td>从“弹不好”到“爱上舞台”：我的钢琴成长日记</td>
+                    <td>2025-03-11</td>
+                </tr>
+                <tr>
+                    <td>王雅（钢琴社活动部）</td>
+                    <td>136****9876</td>
+                    <td>古典钢琴名曲赏析会（2025春季场）筹备细节</td>
+                    <td>2025-03-12</td>
+                </tr>
+            </table>
+        </div>
+
+        <!-- ④ 页面链接区：更新“在线咨询”为钢琴社job3.html链接 -->
+        <div class="link-area">
+            <div>
+                <p>回顾精彩：<a href="https://hongchenwusdnu.github.io/bookstore/job4.html" class="red">往期静夜分享会照片（含钢琴演奏片段）</a></p>
+                <p>咨询钢琴社/分享会：<a href="https://gsy35.github.io/hhh/job3.html" class="blue">在线咨询校园钢琴社2025招新及分享会详情</a></p>
+            </div>
+        </div>
+
+        <!-- ⑤ 底部公告区：3段文本+换行符，含钢琴联动信息 -->
+        <div class="notice">
+            <h3>底部公告</h3>
+            <p>1. 本期钢琴主题分享会时间：2025年3月20日19:00-21:00，地点：艺术楼钢琴教室301（同钢琴社活动场地）<br>现场提供钢琴社招新报名表，填写后可直接提交给社长陈曦，无需额外线上报名！</p>
+            <p>2. 参与分享会需携带1本“钢琴相关读物”（如曲谱、名家传记、音乐评论等），用于现场交换阅读；零基础同学可携带《钢琴基础指法教程》，老社员将现场解答基础疑问。</p>
+            <p>3. 若无法到场，请提前24小时联系负责人林墨（电话：139****8765）取消报名；分享会结束后，可免费观看钢琴社成员排练《童年的回忆》《土耳其进行曲》等曲目。</p>
+        </div>
+    </div>
+</body>
+</html>
